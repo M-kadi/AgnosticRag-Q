@@ -44,6 +44,11 @@ Designed for **local, on-premises, and cloud deployment**, AgnosticRag-Q provide
 ![Flow Chart : Details](images/AgnosticRag_flowchart_details.png)
 
   --- 
+#### RagSql
+
+![RagSql](images/RagSQL.png)
+
+  ---   
 <table>
   <tr>
     <td align="center">
